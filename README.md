@@ -40,9 +40,3 @@
 | Project | Description | Stack |
 | --- | --- | --- |
 | **[User Authentication System](https://github.com/m-shayan1/User-Authentication-System)** | FastAPI auth backend with Argon2 password hashing, JWT refresh token rotation, RBAC dashboards, and Google OAuth 2.0. | `FastAPI` `PostgreSQL` `SQLAlchemy` `PyJWT` `Authlib` |
-
----
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=m-shayan1&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="Muhammad Shayan's GitHub stats" />
-</div>
