@@ -1,0 +1,118 @@
+<svg width="900" height="245" viewBox="0 0 900 245" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="900" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="55%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="cyan-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 65) rotate(25) scale(340 160)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emerald-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 200) rotate(-15) scale(260 130)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top-accent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.35"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="243" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+    .cursor { animation: blinkCursor 1.1s step-end infinite; }
+  </style>
+
+  <!-- Base Surface -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="900" height="245" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="900" height="245" fill="url(#dot-grid)"/>
+    <rect x="0" y="0" width="900" height="245" fill="url(#cyan-glow)"/>
+    <rect x="0" y="0" width="900" height="245" fill="url(#emerald-glow)"/>
+    <rect x="0" y="0" width="900" height="2.5" fill="url(#top-accent)"/>
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="1" y="1" width="898" height="243" rx="14" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Terminal Bar -->
+  <line x1="1" y1="42" x2="899" y2="42" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="26" cy="21" r="4.5" fill="#334155"/>
+  <circle cx="42" cy="21" r="4.5" fill="#334155"/>
+  <circle cx="58" cy="21" r="4.5" fill="#334155"/>
+  <text x="80" y="25" class="mono" font-size="11.5" fill="#64748B">m-shayan1@backend</text>
+  <text x="206" y="25" class="mono" font-size="11.5" fill="#475569">:</text>
+  <text x="215" y="25" class="mono" font-size="11.5" fill="#38BDF8">~/systems</text>
+  <text x="282" y="25" class="mono" font-size="11.5" fill="#64748B">$ whoami</text>
+  <rect x="346" y="15" width="6" height="12" fill="#38BDF8" class="cursor"/>
+
+  <!-- Top Right Live Status Pill -->
+  <rect x="688" y="10" width="192" height="22" rx="11" fill="#064E3B" fill-opacity="0.35" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="704" cy="21" r="3.5" fill="#10B981" class="pulse"/>
+  <text x="715" y="25" class="mono" font-size="10.5" font-weight="600" fill="#34D399" letter-spacing="0.4">OPEN TO BACKEND ROLES</text>
+
+  <!-- Left Main Identity -->
+  <text x="36" y="96" class="sans" font-size="34" font-weight="800" fill="#F8FAFC" letter-spacing="-0.6">Muhammad Shayan</text>
+
+  <text x="36" y="124" class="mono" font-size="12.5" font-weight="600" fill="#38BDF8">Backend Software Engineer</text>
+  <text x="228" y="124" class="mono" font-size="12.5" fill="#475569">·</text>
+  <text x="240" y="124" class="mono" font-size="12" fill="#CBD5E1">Python · FastAPI · Security &amp; Data</text>
+
+  <text x="36" y="158" class="sans" font-size="13.5" fill="#94A3B8">Architecting production-grade REST APIs, zero-trust authentication flows,</text>
+  <text x="36" y="178" class="sans" font-size="13.5" fill="#94A3B8">and reliable relational data layers built for clarity and security.</text>
+
+  <!-- Bottom Left Core Tags -->
+  <rect x="36" y="198" width="84" height="24" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="78" y="214" text-anchor="middle" class="mono" font-size="11" fill="#38BDF8">FastAPI</text>
+
+  <rect x="128" y="198" width="102" height="24" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="179" y="214" text-anchor="middle" class="mono" font-size="11" fill="#818CF8">PostgreSQL</text>
+
+  <rect x="238" y="198" width="104" height="24" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="290" y="214" text-anchor="middle" class="mono" font-size="11" fill="#10B981">JWT / OAuth2</text>
+
+  <rect x="350" y="198" width="102" height="24" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="401" y="214" text-anchor="middle" class="mono" font-size="11" fill="#CBD5E1">SQLAlchemy</text>
+
+  <rect x="460" y="198" width="82" height="24" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <text x="501" y="214" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">CI / CD</text>
+
+  <!-- Right Side Telemetry Panel -->
+  <rect x="576" y="64" width="290" height="158" rx="10" fill="#0B1120" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="576" y1="92" x2="866" y2="92" stroke="#1E293B" stroke-width="1"/>
+  <text x="592" y="82" class="mono" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="0.8">ENGINEER.CONFIG.YML</text>
+  <circle cx="848" cy="78" r="3.5" fill="#38BDF8"/>
+
+  <text x="592" y="116" class="mono" font-size="11.5" fill="#64748B">handle:</text>
+  <text x="676" y="116" class="mono" font-size="11.5" fill="#F8FAFC">"m-shayan1"</text>
+
+  <text x="592" y="138" class="mono" font-size="11.5" fill="#64748B">location:</text>
+  <text x="676" y="138" class="mono" font-size="11.5" fill="#CBD5E1">"Islamabad, PK"</text>
+
+  <text x="592" y="160" class="mono" font-size="11.5" fill="#64748B">runtime:</text>
+  <text x="676" y="160" class="mono" font-size="11.5" fill="#38BDF8">"Python 3 · ASGI"</text>
+
+  <text x="592" y="182" class="mono" font-size="11.5" fill="#64748B">security:</text>
+  <text x="676" y="182" class="mono" font-size="11.5" fill="#10B981">"RS256 · Argon2 · RBAC"</text>
+
+  <text x="592" y="204" class="mono" font-size="11.5" fill="#64748B">testing:</text>
+  <text x="676" y="204" class="mono" font-size="11.5" fill="#818CF8">"Pytest · GH Actions"</text>
+</svg>

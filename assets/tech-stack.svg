@@ -1,0 +1,103 @@
+<svg width="900" height="236" viewBox="0 0 900 236" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="col-bg" x1="0" y1="0" x2="0" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B0F17"/>
+    </linearGradient>
+    <clipPath id="col1-clip"><rect x="1" y="1" width="288" height="234" rx="12"/></clipPath>
+    <clipPath id="col2-clip"><rect x="306" y="1" width="288" height="234" rx="12"/></clipPath>
+    <clipPath id="col3-clip"><rect x="611" y="1" width="288" height="234" rx="12"/></clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- COLUMN 1: Backend & APIs -->
+  <g clip-path="url(#col1-clip)">
+    <rect x="1" y="1" width="288" height="234" fill="url(#col-bg)"/>
+    <rect x="1" y="1" width="288" height="3" fill="#38BDF8"/>
+  </g>
+  <rect x="1" y="1" width="288" height="234" rx="12" stroke="#1E293B" stroke-width="1.4"/>
+  <text x="20" y="30" class="mono" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="0.8">BACKEND &amp; APIS</text>
+
+  <!-- Items Col 1 -->
+  <rect x="18" y="46" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="34" cy="65" r="4" fill="#38BDF8"/>
+  <text x="48" y="63" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Python</text>
+  <text x="48" y="77" class="mono" font-size="10" fill="#64748B">Core Backend Language</text>
+
+  <rect x="18" y="92" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="34" cy="111" r="4" fill="#38BDF8"/>
+  <text x="48" y="109" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">FastAPI</text>
+  <text x="48" y="123" class="mono" font-size="10" fill="#64748B">High-Performance ASGI APIs</text>
+
+  <rect x="18" y="138" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="34" cy="157" r="4" fill="#38BDF8"/>
+  <text x="48" y="155" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Pydantic</text>
+  <text x="48" y="169" class="mono" font-size="10" fill="#64748B">Typed Schemas &amp; Validation</text>
+
+  <rect x="18" y="184" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="34" cy="203" r="4" fill="#38BDF8"/>
+  <text x="48" y="201" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">REST &amp; OpenAPI</text>
+  <text x="48" y="215" class="mono" font-size="10" fill="#64748B">Swagger Docs &amp; Contract Design</text>
+
+  <!-- COLUMN 2: Auth & Security -->
+  <g clip-path="url(#col2-clip)">
+    <rect x="306" y="1" width="288" height="234" fill="url(#col-bg)"/>
+    <rect x="306" y="1" width="288" height="3" fill="#10B981"/>
+  </g>
+  <rect x="306" y="1" width="288" height="234" rx="12" stroke="#1E293B" stroke-width="1.4"/>
+  <text x="325" y="30" class="mono" font-size="11" font-weight="700" fill="#10B981" letter-spacing="0.8">AUTH &amp; SECURITY</text>
+
+  <!-- Items Col 2 -->
+  <rect x="323" y="46" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="339" cy="65" r="4" fill="#10B981"/>
+  <text x="353" y="63" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">JWT (HS256 / RS256)</text>
+  <text x="353" y="77" class="mono" font-size="10" fill="#64748B">Refresh Token Rotation · PyJWT</text>
+
+  <rect x="323" y="92" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="339" cy="111" r="4" fill="#10B981"/>
+  <text x="353" y="109" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Google OAuth 2.0</text>
+  <text x="353" y="123" class="mono" font-size="10" fill="#64748B">Federated Login via Authlib</text>
+
+  <rect x="323" y="138" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="339" cy="157" r="4" fill="#10B981"/>
+  <text x="353" y="155" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Argon2 Hashing</text>
+  <text x="353" y="169" class="mono" font-size="10" fill="#64748B">Memory-Hard Credential Security</text>
+
+  <rect x="323" y="184" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="339" cy="203" r="4" fill="#10B981"/>
+  <text x="353" y="201" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">RBAC Architecture</text>
+  <text x="353" y="215" class="mono" font-size="10" fill="#64748B">Role &amp; Permission Enforcement</text>
+
+  <!-- COLUMN 3: Databases & Data Layer -->
+  <g clip-path="url(#col3-clip)">
+    <rect x="611" y="1" width="288" height="234" fill="url(#col-bg)"/>
+    <rect x="611" y="1" width="288" height="3" fill="#818CF8"/>
+  </g>
+  <rect x="611" y="1" width="288" height="234" rx="12" stroke="#1E293B" stroke-width="1.4"/>
+  <text x="630" y="30" class="mono" font-size="11" font-weight="700" fill="#A5B4FC" letter-spacing="0.8">DATABASES &amp; DATA</text>
+
+  <!-- Items Col 3 -->
+  <rect x="628" y="46" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="644" cy="65" r="4" fill="#818CF8"/>
+  <text x="658" y="63" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">PostgreSQL</text>
+  <text x="658" y="77" class="mono" font-size="10" fill="#64748B">Primary Production RDBMS</text>
+
+  <rect x="628" y="92" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="644" cy="111" r="4" fill="#818CF8"/>
+  <text x="658" y="109" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">MySQL &amp; SQLite</text>
+  <text x="658" y="123" class="mono" font-size="10" fill="#64748B">Relational &amp; Embedded Storage</text>
+
+  <rect x="628" y="138" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="644" cy="157" r="4" fill="#818CF8"/>
+  <text x="658" y="155" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">SQLAlchemy</text>
+  <text x="658" y="169" class="mono" font-size="10" fill="#64748B">ORM &amp; Relational Query Layer</text>
+
+  <rect x="628" y="184" width="254" height="38" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="644" cy="203" r="4" fill="#818CF8"/>
+  <text x="658" y="201" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Alembic</text>
+  <text x="658" y="215" class="mono" font-size="10" fill="#64748B">Versioned Schema Migrations</text>
+</svg>
