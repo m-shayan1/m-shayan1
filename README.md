@@ -70,15 +70,13 @@
 <h3 align="center">GitHub Telemetry</h3>
 
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=m-shayan1&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=38BDF8&icon_color=10B981&text_color=C9D1D9&border_color=1E293B&border_radius=10" height="172" alt="GitHub Stats" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=m-shayan1&layout=compact&langs_count=6&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_color=1E293B&border_radius=10" height="172" alt="Top Languages" />
+  <img src="./assets/github-stats.svg" width="100%" alt="GitHub Metrics and Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.vercel.app/?user=m-shayan1&background=0D1117&border=1E293B&border_radius=10&ring=38BDF8&fire=10B981&currStreakNum=F8FAFC&sideNums=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B" alt="GitHub Streak" />
+  <img src="./assets/github-streak.svg" width="100%" alt="GitHub Contribution Streak" />
 </div>
 
 <br/>
